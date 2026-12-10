@@ -135,7 +135,7 @@ The WhatsApp Bot Dullah MD💫 is released under the [MIT License](https://opens
          `don't change here`
 
 
-## ⚠️ Reminder
+##  Reminder
 
 - This bot has no issues on the WhatsApp side, and it works perfectly on Heroku—100% safe and not banned. Use it for your WhatsApp activities and other things; it will help you a lot.
 .
